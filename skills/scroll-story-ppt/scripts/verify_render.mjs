@@ -62,7 +62,7 @@ function getFreePort() {
   });
 }
 
-async function waitForWsUrl(port, timeoutMs = 15000) {
+async function waitForWsUrl(port, timeoutMs = 30000) {
   const start = Date.now();
   while (Date.now() - start < timeoutMs) {
     try {
@@ -321,6 +321,9 @@ async function main() {
       "--no-sandbox",
       "--disable-gpu",
       "--disable-dev-shm-usage",
+      "--disable-extensions",
+      "--no-first-run",
+      "--no-default-browser-check",
       "about:blank",
     ],
     { stdio: "ignore" }
