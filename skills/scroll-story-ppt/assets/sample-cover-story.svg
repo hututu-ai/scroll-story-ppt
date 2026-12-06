@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" fill="none">
+  <rect width="880" height="600" fill="#FFFFFF"/>
+
+  <!-- Subtle polka-dot studio halo -->
+  <g fill="#84CC16" opacity="0.16">
+    <circle cx="96" cy="108" r="10"/><circle cx="176" cy="84" r="7"/><circle cx="770" cy="112" r="11"/>
+    <circle cx="806" cy="214" r="7"/><circle cx="74" cy="482" r="9"/><circle cx="786" cy="492" r="10"/>
+  </g>
+
+  <!-- Back stacked cardstock sheet -->
+  <rect x="134" y="132" width="628" height="392" rx="14" fill="#F2FBE0" stroke="#000000" stroke-width="3"/>
+
+  <!-- Top physical hanging-folder ear & alternating index tabs -->
+  <path d="M116 144 V102 C116 90 126 82 138 82 H276 C288 82 296 90 296 102 V144 Z" fill="#FFFFFF" stroke="#000000" stroke-width="3"/>
+  <circle cx="152" cy="113" r="8" fill="#FDE047" stroke="#000000" stroke-width="2.5"/>
+  <circle cx="178" cy="113" r="8" fill="#C7E97A" stroke="#000000" stroke-width="2.5"/>
+  <circle cx="204" cy="113" r="8" fill="#84CC16" stroke="#000000" stroke-width="2.5"/>
+
+  <!-- Active white tab -->
+  <path d="M306 144 V98 C306 88 314 82 324 82 H436 C446 82 454 88 454 98 V144 Z" fill="#FFFFFF" stroke="#000000" stroke-width="3"/>
+  <circle cx="340" cy="113" r="5" fill="#84CC16" stroke="#000000" stroke-width="2"/>
+  <rect x="356" y="108" width="72" height="10" rx="5" fill="#000000"/>
+
+  <!-- Inactive alternating tabs -->
+  <path d="M464 144 V106 C464 96 472 90 482 90 H592 C602 90 610 96 610 106 V144 Z" fill="#FEF9C3" stroke="#000000" stroke-width="3"/>
+  <rect x="494" y="114" width="84" height="8" rx="4" fill="#666666" opacity="0.6"/>
+
+  <path d="M620 144 V106 C620 96 628 90 638 90 H724 C734 90 742 96 742 106 V144 Z" fill="#F2FBE0" stroke="#000000" stroke-width="3"/>
+  <rect x="646" y="114" width="68" height="8" rx="4" fill="#666666" opacity="0.6"/>
+
+  <!-- Main physical folder sheet -->
+  <rect x="116" y="140" width="632" height="372" rx="12" fill="#FFFFFF" stroke="#000000" stroke-width="3"/>
+  <!-- Erase active tab & ear bottom seam -->
+  <rect x="119" y="136" width="174" height="10" fill="#FFFFFF"/>
+  <rect x="309" y="136" width="142" height="10" fill="#FFFFFF"/>
+
+  <!-- Inside Left: Editorial Title + Highlighter + Songti Lines -->
+  <rect x="160" y="184" width="96" height="10" rx="5" fill="#65A30D" opacity="0.65"/>
+  <rect x="160" y="212" width="196" height="22" rx="4" fill="#000000"/>
+  <rect x="236" y="254" width="136" height="14" rx="2" fill="#C7E97A"/>
+  <rect x="160" y="246" width="206" height="22" rx="4" fill="#000000"/>
+  <rect x="160" y="294" width="212" height="8" rx="4" fill="#8A9182" opacity="0.55"/>
+  <rect x="160" y="312" width="176" height="8" rx="4" fill="#8A9182" opacity="0.45"/>
+
+  <!-- Tactile Soft-Lime CTA -->
+  <rect x="164" y="352" width="134" height="40" rx="6" fill="#000000"/>
+  <rect x="160" y="348" width="134" height="40" rx="6" fill="#C7E97A" stroke="#000000" stroke-width="2.5"/>
+  <rect x="184" y="364" width="64" height="8" rx="4" fill="#000000"/>
+  <path d="M262 368 H276 M271 362 L277 368 L271 374" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Inside Right: Asymmetric Bento + Obsidian Dark Anchor -->
+  <!-- Card 1: Soft lime Bento hero -->
+  <rect x="424" y="184" width="280" height="114" rx="10" fill="#000000"/>
+  <rect x="420" y="180" width="280" height="114" rx="10" fill="#F2FBE0" stroke="#000000" stroke-width="2.5"/>
+  <text x="442" y="220" font-family="Space Grotesk, DIN Alternate, sans-serif" font-size="30" font-weight="700" fill="#000000">01</text>
+  <rect x="614" y="198" width="66" height="22" rx="5" fill="#FDE047" stroke="#000000" stroke-width="2"/>
+  <rect x="442" y="242" width="168" height="11" rx="5" fill="#000000"/>
+  <rect x="442" y="264" width="216" height="8" rx="4" fill="#555555" opacity="0.55"/>
+
+  <!-- Card 2: Light card -->
+  <rect x="424" y="314" width="130" height="148" rx="10" fill="#000000"/>
+  <rect x="420" y="310" width="130" height="148" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="438" y="344" font-family="Space Grotesk, DIN Alternate, sans-serif" font-size="22" font-weight="700" fill="#65A30D">02</text>
+  <rect x="438" y="366" width="84" height="10" rx="5" fill="#000000"/>
+  <rect x="438" y="388" width="92" height="7" rx="3.5" fill="#777777" opacity="0.55"/>
+  <rect x="438" y="404" width="76" height="7" rx="3.5" fill="#777777" opacity="0.45"/>
+  <rect x="438" y="426" width="54" height="16" rx="4" fill="#F2FBE0" stroke="#000000" stroke-width="1.5"/>
+
+  <!-- Card 3: Surgical #141414 Dark Anchor -->
+  <rect x="572" y="314" width="132" height="148" rx="10" fill="#84CC16"/>
+  <rect x="568" y="310" width="132" height="148" rx="10" fill="#141414" stroke="#000000" stroke-width="2.5"/>
+  <text x="588" y="352" font-family="Space Grotesk, DIN Alternate, sans-serif" font-size="34" font-weight="700" fill="#C7E97A">4×</text>
+  <rect x="588" y="372" width="82" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="588" y="394" width="92" height="7" rx="3.5" fill="#B8B8B8" opacity="0.7"/>
+  <rect x="588" y="410" width="70" height="7" rx="3.5" fill="#B8B8B8" opacity="0.55"/>
+  <rect x="588" y="428" width="60" height="14" rx="7" fill="#C7E97A" opacity="0.22" stroke="#C7E97A" stroke-width="1.5"/>
+
+  <!-- Signature lime sparkle on active dark card -->
+  <circle cx="568" cy="310" r="15" fill="#84CC16" stroke="#000000" stroke-width="2.5"/>
+  <path d="M568 301 L570.6 307.4 L577 310 L570.6 312.6 L568 319 L565.4 312.6 L559 310 L565.4 307.4 Z" fill="#000000"/>
+
+  <!-- Decorative corner sparkles -->
+  <path d="M776 318 L780 328 L790 332 L780 336 L776 346 L772 336 L762 332 L772 328 Z" fill="#FDE047" stroke="#000000" stroke-width="2"/>
+  <path d="M88 242 L91 250 L99 253 L91 256 L88 264 L85 256 L77 253 L85 250 Z" fill="#C7E97A" stroke="#000000" stroke-width="2"/>
+
+  <!-- Footer hairline -->
+  <line x1="156" y1="482" x2="708" y2="482" stroke="#E5E9DF" stroke-width="1.5"/>
+  <rect x="156" y="492" width="110" height="6" rx="3" fill="#B6BDB0"/>
+  <rect x="640" y="489" width="68" height="14" rx="4" fill="#C7E97A" stroke="#000000" stroke-width="1.5"/>
+</svg>

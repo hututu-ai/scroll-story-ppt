@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Scroll Story 轻野长卷视觉结构</title>
+  <desc id="desc">暖墨连续外框中包含柔绿标题、圆角内容卡和右侧章节轨道</desc>
+  <rect width="1200" height="800" fill="#FCFAFB"/>
+  <rect x="74" y="62" width="884" height="660" rx="12" fill="#FFFFFF" stroke="#453A40" stroke-width="5"/>
+  <rect x="90" y="78" width="884" height="660" rx="12" fill="none" stroke="#453A40" stroke-width="5"/>
+  <rect x="116" y="112" width="250" height="58" rx="20" fill="#DFF58A"/>
+  <rect x="116" y="206" width="500" height="34" rx="17" fill="#453A40"/>
+  <rect x="116" y="266" width="700" height="16" rx="8" fill="#ECE6E8"/>
+  <rect x="116" y="302" width="620" height="16" rx="8" fill="#ECE6E8"/>
+  <rect x="116" y="370" width="330" height="248" rx="34" fill="#F6FBE8" stroke="#ECE6E8" stroke-width="3"/>
+  <rect x="476" y="370" width="330" height="248" rx="34" fill="#FFFFFF" stroke="#ECE6E8" stroke-width="3"/>
+  <rect x="1018" y="180" width="116" height="390" rx="24" fill="#FFFFFF" stroke="#453A40" stroke-width="4"/>
+  <line x1="1052" y1="236" x2="1052" y2="512" stroke="#ECE6E8" stroke-width="8" stroke-linecap="round"/>
+  <line x1="1052" y1="236" x2="1052" y2="388" stroke="#B7D94E" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1052" cy="388" r="18" fill="#DFF58A" stroke="#453A40" stroke-width="4"/>
+  <rect x="1080" y="370" width="34" height="36" rx="12" fill="#DFF58A"/>
+</svg>

@@ -1,0 +1,44 @@
+name: Verify Scroll Story PPT
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  verify-all-modes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Chromium for headless CDP verification
+        run: |
+          if ! command -v google-chrome >/dev/null 2>&1 && ! command -v chromium-browser >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y chromium-browser
+          fi
+
+      - name: Validate example story JSON
+        run: python3 skills/scroll-story-ppt/scripts/validate_story.py skills/scroll-story-ppt/references/example-story.json
+
+      - name: Build and verify all 4 presentation modes
+        run: |
+          for mode in travel-scroll workbench-scroll slides tab-deck; do
+            echo "=== Testing mode: $mode ==="
+            python3 skills/scroll-story-ppt/scripts/scaffold_story.py \
+              skills/scroll-story-ppt/references/example-story.json \
+              --mode "$mode" \
+              --output "/tmp/ci-$mode" \
+              --overwrite \
+              --verify
+          done

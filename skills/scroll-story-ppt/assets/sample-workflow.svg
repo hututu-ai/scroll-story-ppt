@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" fill="none">
+  <rect width="880" height="560" fill="#FFFFFF"/>
+
+  <!-- Pipeline flow: 4 crisp brutalist nodes connected by lime arrows -->
+  <!-- Step 1: story.json -->
+  <rect x="64" y="154" width="166" height="236" rx="12" fill="#000000"/>
+  <rect x="58" y="148" width="166" height="236" rx="12" fill="#F7F7F7" stroke="#000000" stroke-width="3"/>
+  <rect x="78" y="170" width="44" height="24" rx="5" fill="#FDE047" stroke="#000000" stroke-width="2"/>
+  <text x="90" y="187" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800" fill="#000000">01</text>
+  <text x="78" y="232" font-family="Source Han Sans CN, PingFang SC, sans-serif" font-size="22" font-weight="900" fill="#000000">结构化数据</text>
+  <text x="78" y="256" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#65A30D">story.json</text>
+  <rect x="78" y="282" width="122" height="10" rx="5" fill="#000000" opacity="0.16"/>
+  <rect x="78" y="302" width="102" height="10" rx="5" fill="#000000" opacity="0.16"/>
+  <rect x="78" y="322" width="114" height="10" rx="5" fill="#84CC16" opacity="0.5"/>
+  <rect x="78" y="348" width="90" height="18" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+
+  <!-- Arrow 1 -->
+  <path d="M238 266 H274 M265 256 L276 266 L265 276" stroke="#84CC16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2: Auto Visuals + Validate -->
+  <rect x="292" y="128" width="186" height="288" rx="12" fill="#000000"/>
+  <rect x="286" y="122" width="186" height="288" rx="12" fill="#F2FBE0" stroke="#000000" stroke-width="3"/>
+  <rect x="306" y="144" width="44" height="24" rx="5" fill="#C7E97A" stroke="#000000" stroke-width="2"/>
+  <text x="318" y="161" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800" fill="#000000">02</text>
+  <text x="306" y="206" font-family="Source Han Sans CN, PingFang SC, sans-serif" font-size="22" font-weight="900" fill="#000000">双轨配图</text>
+  <text x="306" y="232" font-family="Source Han Sans CN, PingFang SC, sans-serif" font-size="22" font-weight="900" fill="#000000">与规则校验</text>
+
+  <!-- Two sub-chips -->
+  <rect x="306" y="258" width="146" height="54" rx="8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+  <circle cx="326" cy="285" r="9" fill="#84CC16" stroke="#000000" stroke-width="2"/>
+  <text x="344" y="282" font-family="Source Han Sans CN, PingFang SC, sans-serif" font-size="13" font-weight="800" fill="#000000">Logo &amp; 截图</text>
+  <text x="344" y="299" font-family="JetBrains Mono, monospace" font-size="10" fill="#666666">fetch_visuals</text>
+
+  <rect x="306" y="326" width="146" height="54" rx="8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+  <circle cx="326" cy="353" r="9" fill="#FDE047" stroke="#000000" stroke-width="2"/>
+  <text x="344" y="350" font-family="Source Han Sans CN, PingFang SC, sans-serif" font-size="13" font-weight="800" fill="#000000">零孤字校验</text>
+  <text x="344" y="367" font-family="JetBrains Mono, monospace" font-size="10" fill="#666666">validate_story</text>
+
+  <!-- Arrow 2 -->
+  <path d="M486 266 H522 M513 256 L524 266 L513 276" stroke="#84CC16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3: Headless Chrome QA (Dark Anchor!) -->
+  <rect x="540" y="138" width="154" height="268" rx="12" fill="#84CC16"/>
+  <rect x="534" y="132" width="154" height="268" rx="12" fill="#141414" stroke="#000000" stroke-width="3"/>
+  <rect x="554" y="154" width="44" height="24" rx="5" fill="#C7E97A"/>
+  <text x="566" y="171" font-family="JetBrains Mono, monospace" font-size="13" font-weight="800" fill="#000000">03</text>
+  <text x="554" y="218" font-family="Source Han Sans CN, PingFang SC, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF">无头浏览器</text>
+  <text x="554" y="246" font-family="Source Han Sans CN, PingFang SC, sans-serif" font-size="22" font-weight="900" fill="#C7E97A">自动验收</text>
+  <text x="554" y="286" font-family="JetBrains Mono, monospace" font-size="12" fill="#B8B8B8">✓ 0 overflow</text>
+  <text x="554" y="310" font-family="JetBrains Mono, monospace" font-size="12" fill="#B8B8B8">✓ 0 clipping</text>
+  <text x="554" y="334" font-family="JetBrains Mono, monospace" font-size="12" fill="#B8B8B8">✓ 0 contrast</text>
+  <text x="554" y="358" font-family="JetBrains Mono, monospace" font-size="12" fill="#C7E97A">✓ 1440 &amp; 390</text>
+
+  <!-- Arrow 3 -->
+  <path d="M702 266 H732 M723 256 L734 266 L723 276" stroke="#84CC16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4: Offline Bundle -->
+  <rect x="748" y="176" width="84" height="192" rx="12" fill="#000000"/>
+  <rect x="742" y="170" width="84" height="192" rx="12" fill="#C7E97A" stroke="#000000" stroke-width="3"/>
+  <text x="760" y="216" font-family="Space Grotesk, DIN Alternate, sans-serif" font-size="28" font-weight="700" fill="#000000">4×</text>
+  <text x="758" y="252" font-family="Source Han Sans CN, PingFang SC, sans-serif" font-size="16" font-weight="900" fill="#000000">离线</text>
+  <text x="758" y="274" font-family="Source Han Sans CN, PingFang SC, sans-serif" font-size="16" font-weight="900" fill="#000000">直开</text>
+  <rect x="756" y="302" width="56" height="36" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+  <text x="764" y="325" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#000000">.html</text>
+</svg>
