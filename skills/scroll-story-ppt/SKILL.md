@@ -1,6 +1,6 @@
 ---
 name: scroll-story-ppt
-description: "Create or revise deterministic, self-contained HTML story presentations in a locked Lime Brutalism / New Brutalism Light design system with four modes: travel-scroll (轻野长卷), workbench-scroll (粗野模块化工作台长卷), slides (16:9 左右翻页 PPT), and tab-deck (物理文件夹步进演示). Use for 滚动介绍页、长卷网页、网页 PPT、左右翻页演示、文件夹步进演示、录屏口播课件、产品介绍长页、教程讲解页、比赛路演页、方法论发布页."
+description: "Create or revise deterministic, self-contained HTML story presentations in a locked Lime Brutalism / New Brutalism Light design system with four modes: tab-deck (复古文件夹), slides (极简宽屏 PPT), workbench-scroll (粗野窗口长卷), and travel-scroll (轻野杂志长卷). Use for 复古文件夹、极简宽屏 PPT、粗野窗口长卷、轻野杂志长卷、滚动介绍页、长卷网页、网页 PPT、左右翻页演示、文件夹步进演示、录屏口播课件、教程讲解页、比赛路演页."
 ---
 
 # Scroll Story PPT
@@ -24,10 +24,10 @@ Read [mode-routing.md](references/mode-routing.md) before authoring. The exact s
 
 | Mode | Chinese Name | Best For | Visual & Interaction Grammar |
 |---|---|---|---|
-| `travel-scroll` | **轻野长卷**（默认） | 产品介绍、长文叙事、作品集、方法论发布 | 外硬内轻：暖纸底 `#fafbf8`、仅最外层 `2px #000` 硬框、内层浅灰绿细框 `#dce5ce` + 宋体导语双字体 + 左侧粘性时间线；桌面右侧目录支持 **`收起 ›` / `M`** 折叠 |
-| `workbench-scroll` | **粗野长卷** | 工具教程、搭建日志、流程拆解、技术分享 | 由外到内彻底粗野：点阵蓝图底 `#f7f7f7`、封面与每章均为独立悬浮的三圆点工作台硬框（无套娃外框）、全无衬线+等宽字体、黄色图注条、底部 `#000` 状态栏、可收起目录 |
-| `slides` | **PPT 左右翻页** | 现场演讲、比赛路演、讲师控节奏汇报 | 纯净 16:9 固定舞台；自动分页（时间线 >3 条、卡片/Bento >4 张、模块独立成续页）；暗黑宣言屏全幅切换黑曜石底；键盘与按钮左右翻页 |
-| `tab-deck` | **物理文件夹步进演示** | **录屏口播讲解、分步教程、软件/概念拆解视频** | 固定 16:9 物理吊挂文件夹（带叠纸厚度边）；左上白耳 + 顶部浅绿/浅黄交替索引标签，激活页上升并无缝融入白纸；纯净主标题+配图封面；`→`/`Space` 逐张揭晓右侧卡片或横向流程 |
+| `travel-scroll` | **轻野杂志长卷**（默认） | 产品介绍、长文叙事、作品集、方法论发布 | 外硬内轻：暖纸底 `#fafbf8`、仅最外层 `2px #000` 硬框、内层浅灰绿细框 `#dce5ce` + 宋体导语双字体 + 左侧粘性时间线；桌面右侧目录支持 **`收起 ›` / `M`** 折叠 |
+| `workbench-scroll` | **粗野窗口长卷** | 工具教程、搭建日志、流程拆解、技术分享 | 由外到内彻底粗野：点阵蓝图底 `#f7f7f7`、封面与每章均为独立悬浮的三圆点工作台硬框（无套娃外框）、全无衬线+等宽字体、黄色图注条、底部 `#000` 状态栏、可收起目录 |
+| `slides` | **极简宽屏 PPT** | 现场演讲、比赛路演、讲师控节奏汇报 | 纯净 16:9 固定舞台；自动分页（时间线 >3 条、卡片/Bento >4 张、模块独立成续页）；暗黑宣言屏全幅切换黑曜石底；键盘与按钮左右翻页 |
+| `tab-deck` | **复古文件夹** | **录屏口播讲解、分步教程、软件/概念拆解视频** | 固定 16:9 物理吊挂文件夹（带叠纸厚度边）；左上白耳 + 顶部浅绿/浅黄交替索引标签，激活页上升并无缝融入白纸；纯净主标题+配图封面；`→`/`Space` 逐张揭晓右侧卡片或横向流程 |
 
 ## High-Taste Pacing & Copy Blueprint
 

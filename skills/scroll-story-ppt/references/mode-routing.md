@@ -2,7 +2,7 @@
 
 One portable `story.json` content model powers four locked presentation modes. Switch modes with `meta.mode` or `--mode <mode>` on `scripts/scaffold_story.py` — never rewrite the HTML/CSS engine by hand.
 
-## 1. `travel-scroll` — 轻野长卷（默认长页 · 外硬内轻）
+## 1. `travel-scroll` — 轻野杂志长卷（默认长页 · 外硬内轻）
 
 Use for long-form reading, product explainers, portfolios, essays, and shareable web articles.
 
@@ -11,7 +11,7 @@ Use for long-form reading, product explainers, portfolios, essays, and shareable
 - **Editorial typography & sticky timeline**: Restrained Songti serif leads/captions paired with tightened bold sans headlines; desktop `timeline` chapters use an editorial 2-column split (sticky title on left + crisp timeline cards on right) to eliminate right-side dead whitespace.
 - **Collapsible desktop chapter rail (`>= 1101px`)**: Click `收起 ›` or press `M` to collapse the right rail into a compact vertical `● 目录 01/08` pill while smoothly re-centering the main canvas. Below `1100px`, the rail hides completely with zero empty gutter.
 
-## 2. `workbench-scroll` — 粗野长卷（由外到内彻底粗野 · 模块化工作台）
+## 2. `workbench-scroll` — 粗野窗口长卷（由外到内彻底粗野 · 模块化工作台）
 
 Use for tool tutorials, build logs, process breakdowns, and technical guides.
 
@@ -19,7 +19,7 @@ Use for tool tutorials, build logs, process breakdowns, and technical guides.
 - Pure grotesque sans + geometric display numerals + monospace eyebrows (no serif — strictly utilitarian workshop character), boxed lede, `#fde047` yellow cover caption bar, `#141414` dark prompt/statement blocks, and `#000` bottom status bar.
 - Shares the same **collapsible** desktop right chapter rail (`收起 ›` / `M`) and responsive `<= 1100px` reflow as `travel-scroll`.
 
-## 3. `slides` — PPT 左右翻页（16:9 固定舞台）
+## 3. `slides` — 极简宽屏 PPT（16:9 固定舞台）
 
 Use for live talks, competition pitches, and speaker-paced presentations.
 
@@ -31,7 +31,7 @@ Use for live talks, competition pitches, and speaker-paced presentations.
   - `cards`, `bento`, or `checklist` with `> 4` items splits into chunks of 4 per slide.
   - Every item in `section.modules` becomes its own clean continuation slide.
 
-## 4. `tab-deck` — 物理文件夹步进演示（录屏口播 / 教程拆解）
+## 4. `tab-deck` — 复古文件夹（录屏口播 / 教程拆解）
 
 Use for screen-recording tutorials, video courseware, concept explainers, and step-by-step walkthroughs.
 

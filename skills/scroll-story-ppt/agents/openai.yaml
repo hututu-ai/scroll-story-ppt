@@ -1,6 +1,6 @@
 interface:
-  display_name: "Scroll Story PPT · 新粗野多模式演示"
-  short_description: "从逐字稿自动配图（官方 Logo/截图 + 小黑法 IP 插画）并零漂移生成 4 种高审美 Lime Brutalism 网页演示"
+  display_name: "Scroll Story PPT · 自媒体录屏网页 PPT"
+  short_description: "把视频逐字稿快速变成 4 种高颜值网页演示（复古文件夹 / 极简宽屏 PPT / 粗野窗口长卷 / 轻野杂志长卷），自动配工具真图与小黑插画"
   default_prompt: "Use $scroll-story-ppt to turn my transcript or content into a polished presentation in one of four locked modes (travel-scroll, workbench-scroll, slides, or tab-deck). Auto-source real tool logos/screenshots via scripts/fetch_visuals.mjs and delegate conceptual illustrations to my installed illustration skill per references/auto-visual-sourcing.md, author story.json only (zero hand-edited CSS), then build and auto-verify with scripts/scaffold_story.py --overwrite --verify."
   icon_small: "./assets/icon-small.svg"
   icon_large: "./assets/icon.svg"
