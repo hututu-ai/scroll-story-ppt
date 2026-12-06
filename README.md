@@ -10,7 +10,7 @@
 ### 🎬 先看效果（点开直接体验）
 
 - 👉 **[打开 4 种网页 PPT 在线试玩大厅](https://hututu-ai.github.io/scroll-story-ppt/)**
-- 点开就能模拟录屏体验：[物理文件夹步进版（最推荐录教程）](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=tab-deck) · [16:9 翻页 PPT 版](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=slides) · [工作台教程长卷](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=workbench-scroll) · [轻野图文长卷](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=travel-scroll)
+- 点开就能模拟录屏体验：[物理文件夹步进版（最推荐录教程）](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=tab-deck) · [16:9 翻页 PPT 版](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=slides) · [粗野图文长卷](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=workbench-scroll) · [轻野图文长卷](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=travel-scroll)
 
 ---
 
@@ -40,7 +40,7 @@
 | :--- | :--- | :---: |
 | **文件夹步进版**<br>`tab-deck` ⭐ 录教程首选 | **干货口播、分步教程、软件/概念拆解视频**<br>顶部像文件夹标签一样切章节，按 `→` 或 `空格` 一条条把重点卡片亮出来，录屏讲解超有节奏感 | ![tab-deck](docs/previews/mode-tab-deck-cover.png) |
 | **16:9 翻页 PPT 版**<br>`slides` | **全屏录屏、直播分享、公开课、路演汇报**<br>标准 16:9 画面，一屏一页、大字清晰，键盘左右翻页，适合大屏演示 | ![slides](docs/previews/mode-slides-cover.png) |
-| **工作台教程长卷**<br>`workbench-scroll` | **AI 工具教程、实操拆解、展示提示词/步骤**<br>像桌面小窗口一样一节节排开，提示词和代码块带“一键复制”，观众跟着操作更方便 | ![workbench-scroll](docs/previews/mode-workbench-scroll.png) |
+| **粗野图文长卷**<br>`workbench-scroll` | **AI 工具教程、实操拆解、展示提示词/步骤**<br>像桌面小窗口一样一节节排开，提示词和代码块带“一键复制”，观众跟着操作更方便 | ![workbench-scroll](docs/previews/mode-workbench-scroll.png) |
 | **轻野图文长卷**<br>`travel-scroll` | **边滚屏边讲的长内容，或发网页链接给粉丝当笔记**<br>纸感清爽、自带时间线与章节目录，按 `M` 键可以把右侧目录收起，录屏画面干干净净 | ![travel-scroll](docs/previews/mode-travel-scroll.png) |
 
 <details>
@@ -82,7 +82,7 @@ npx skills add hututu-ai/scroll-story-ppt
 - **录教程 / 干货口播（最常用）**：
   > 用 `scroll-story-ppt` 把我下面这段视频逐字稿做成**文件夹步进网页 PPT**，我要录屏讲解。稿子里提到的工具自动帮我配官方 Logo 和网页截图，抽象概念用小黑配图 Skill（`ian-xiaohei-illustrations`）画插图。
 - **想换成 16:9 翻页 PPT 或长卷给粉丝看**：
-  > 内容不用改，帮我用 `scroll-story-ppt` 再出一版 **16:9 翻页 PPT**（或**轻野长卷 / 工作台长卷**）。
+  > 内容不用改，帮我用 `scroll-story-ppt` 再出一版 **16:9 翻页 PPT**（或**轻野图文长卷 / 粗野图文长卷**）。
 - **换成你自己的账号配色**：
   > 把这套网页 PPT 的主色换成我的品牌色 `#FF6B35`（换成你喜欢的颜色就行）。
 
