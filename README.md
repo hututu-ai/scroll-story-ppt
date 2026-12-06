@@ -1,48 +1,52 @@
 # Scroll Story PPT
 
-> **一份 `story.json`，零漂移稳定输出 4 种高审美 Lime Brutalism 网页演示（轻野长卷 / 粗野工作台 / 16:9 翻页 PPT / 物理文件夹步进演示），支持逐字稿双轨自动配图、内置离线思源黑体、零外部依赖双击即开。**
+> **做自媒体、录教程视频神器：把你的逐字稿丢给 AI，几分钟生成一份直接能录屏开讲的高颜值网页 PPT。**
+>
+> 不用熬夜做 PPT，不用挑模板、不用调排版——写好口播稿发给 AI，打开浏览器就能边切页边讲，讲到哪步亮哪步。
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-84cc16.svg)](./LICENSE)
-[![Fonts: Source Han Sans CN](https://img.shields.io/badge/Offline%20Fonts-Source%20Han%20Sans%20CN-141414.svg)](./skills/scroll-story-ppt/assets/starter/fonts/OFL-1.1.txt)
-[![Modes: 4 Locked](https://img.shields.io/badge/Modes-4%20Locked-c7e97a.svg)](./skills/scroll-story-ppt/references/mode-routing.md)
-[![Verify: Headless Chrome CDP](https://img.shields.io/badge/QA%20Gate-Auto%20Verify-000000.svg)](./skills/scroll-story-ppt/scripts/verify_render.mjs)
+[![在线体验](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%8E%A9-4%E7%A7%8D%E6%BC%94%E7%A4%BA%E5%BD%A2%E6%80%81-c7e97a.svg)](https://hututu-ai.github.io/scroll-story-ppt/)
 
-### 🌐 在线体验（GitHub Pages）
+### 🎬 先看效果（点开直接体验）
 
-- 👉 **[打开 4 模式交互体验大厅](https://hututu-ai.github.io/scroll-story-ppt/)**
-- 直接体验单模式：[物理文件夹步进 `tab-deck`](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=tab-deck) · [轻野长卷 `travel-scroll`](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=travel-scroll) · [粗野工作台 `workbench-scroll`](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=workbench-scroll) · [16:9 翻页 `slides`](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=slides)
+- 👉 **[打开 4 种网页 PPT 在线试玩大厅](https://hututu-ai.github.io/scroll-story-ppt/)**
+- 点开就能模拟录屏体验：[物理文件夹步进版（最推荐录教程）](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=tab-deck) · [16:9 翻页 PPT 版](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=slides) · [工作台教程长卷](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=workbench-scroll) · [轻野图文长卷](https://hututu-ai.github.io/scroll-story-ppt/demo/index.html?mode=travel-scroll)
 
 ---
 
 ## 为什么做这个 Skill？
 
-用 AI 做网页 PPT 最让人崩溃的不是“不会写”，而是**每次效果都不一样、经常翻车**：配色漂移、标题最后留一两个孤字、手机端文字裁切、16:9 舞台竖向溢出、每次改两句文案又得重调半天 CSS。
+如果你平时做**知识分享、AI 教程、软件实操、干货口播或线上课程**，大概率踩过这些坑：
+- 写完逐字稿还要花两三个小时做 PPT，做完还是像十年前的模板；
+- 让 AI 帮你写网页 PPT，每次出来的风格都不一样，字一多就挤成一团、改两句台词版面就崩了；
+- 录屏讲到某个工具还要自己去搜官网 Logo、到处截图贴进页面。
 
-`scroll-story-ppt` 用工程化彻底解决稳定性与审美上限问题：
+**`scroll-story-ppt` 就是为了让你“写完逐字稿，就能直接开录”：**
 
-1. **数据样式彻底解耦（Data-Only）**：AI 永远只写结构化 `story.json`，绝不临场手改 CSS/HTML，每次产出 100% 稳定复现。
-2. **一份数据 · 四种锁定形态**：改一个 `--mode` 参数即可把同一篇内容变成**轻野长卷、粗野工作台、16:9 左右翻页 PPT、物理文件夹步进演示**。
-3. **内置离线思源黑体（不妥协的跨平台字感）**：随 Skill 内置思源黑体 Regular + Heavy（SIL OFL 1.1），配合 `Space Grotesk` 海报数字、收紧 `-0.03em` 大标题与克制宋体导语，Mac / Windows 断网双击 `index.html` 观感一致。
-4. **逐字稿双轨自动配图**：
-   - **轨道 1（真实工具/产品）**：`scripts/fetch_visuals.mjs` 自动抓取官方 SVG/PNG Logo 与 2× Retina 官网实景截屏，绝不捏造假 Logo；
-   - **轨道 2（抽象概念插画）**：原生委派给你已安装的任意配图 Skill（如 `ian-xiaohei-illustrations` 或你自己的个人 IP 配图 Skill）。
-5. **双道自动质检闸门**：前置 `validate_story.py`（拦孤字、超长正文、深黑卡片超额、破图）+ 后置 `verify_render.mjs`（零依赖无头 Chrome 实测 1440 / 1366 / 1080 / 390 四端，检出越界、裁切、图文重叠与暗底对比度故障）。
+1. **给逐字稿就能出网页 PPT**：把你的视频口播稿、笔记或大纲发给 AI，它自动帮你拆章节、提炼金句、排好每一页，视觉始终高级统一，不靠抽盲盒。
+2. **专为录屏讲解设计，节奏拿捏得很顺手**：像翻实体文件夹一样切章节，按键盘空格/方向键**讲到哪一条、画面才亮哪一条**，观众注意力完全跟着你走。
+3. **讲到工具自动配真图，也能接你自己的 IP 画风**：
+   - 逐字稿里提到某款产品、网站或工具，自动去抓官方真实 Logo 和网页截图，不会胡乱生成假图标；
+   - 需要概念插图时，可以直接配合你本地装好的配图 Skill（例如小黑手绘风，或你自己的个人 IP 配图 Skill）。
+4. **打开就能播，不挑电脑也不怕断网**：已经随包自带中文字体（思源黑体），不用额外装字体，Mac 和 Windows 双击网页就能全屏开录。
 
 ---
 
-## 四种锁定模式预览
+## 4 种演示形态，按你的视频类型随便选
 
-| 模式 | 适用场景 | 视觉预览 |
+同一份逐字稿，随时可以切换成下面任意一种形态：
+
+| 演示形态 | 最适合拍什么 / 怎么用 | 实拍效果 |
 | :--- | :--- | :---: |
-| **`tab-deck`**<br>物理文件夹步进演示 | **录屏口播、分步教程、软件与概念拆解视频**<br>物理吊挂文件夹 + 叠纸厚度边 + 顶部索引签无缝融入白纸；`→` / `Space` 逐张揭晓右侧卡片或横向流程 | ![tab-deck](docs/previews/mode-tab-deck-cover.png) |
-| **`travel-scroll`**<br>轻野长卷（外硬内轻） | **产品介绍、长文发布、作品集、方法论专栏**<br>暖纸底 + 外层硬框内层轻卡 + 宋体导语 + 桌面左侧粘性时间线 + 可按 `M` 折叠的右侧目录 | ![travel-scroll](docs/previews/mode-travel-scroll.png) |
-| **`workbench-scroll`**<br>粗野工作台长卷 | **工具教程、搭建日志、流程拆解、技术分享**<br>点阵蓝图桌面 + 独立悬浮的三圆点模块化窗口 + 黄色图注条 + `#000` 底部状态栏 + 可收起目录 | ![workbench-scroll](docs/previews/mode-workbench-scroll.png) |
-| **`slides`**<br>16:9 左右翻页 PPT | **现场演讲、比赛路演、讲师控节奏汇报**<br>纯净 16:9 舞台；长列表与模块自动拆续页；暗黑宣言屏全幅切换黑曜石底 | ![slides](docs/previews/mode-slides-dark.png) |
+| **文件夹步进版**<br>`tab-deck` ⭐ 录教程首选 | **干货口播、分步教程、软件/概念拆解视频**<br>顶部像文件夹标签一样切章节，按 `→` 或 `空格` 一条条把重点卡片亮出来，录屏讲解超有节奏感 | ![tab-deck](docs/previews/mode-tab-deck-cover.png) |
+| **16:9 翻页 PPT 版**<br>`slides` | **全屏录屏、直播分享、公开课、路演汇报**<br>标准 16:9 画面，一屏一页、大字清晰，键盘左右翻页，适合大屏演示 | ![slides](docs/previews/mode-slides-dark.png) |
+| **工作台教程长卷**<br>`workbench-scroll` | **AI 工具教程、实操拆解、展示提示词/步骤**<br>像桌面小窗口一样一节节排开，提示词和代码块带“一键复制”，观众跟着操作更方便 | ![workbench-scroll](docs/previews/mode-workbench-scroll.png) |
+| **轻野图文长卷**<br>`travel-scroll` | **边滚屏边讲的长内容，或发网页链接给粉丝当笔记**<br>纸感清爽、自带时间线与章节目录，按 `M` 键可以把右侧目录收起，录屏画面干干净净 | ![travel-scroll](docs/previews/mode-travel-scroll.png) |
 
 <details>
-<summary>查看更多内页版式截图（暗黑 4× 宣言屏 · 4 卡不对称 Bento · 粘性双栏时间线）</summary>
+<summary>点这里看更多内页效果（深黑金句冲击屏 · 重点卡片布局 · 时间线步骤）</summary>
 
-| 文件夹内暗黑锚点宣言屏 | 4 卡不对称 Bento 步进揭晓 | 轻野长卷左侧粘性时间线 |
+| 重点金句 / 大数字转场屏 | 重点放大卡片布局 | 流程时间线布局 |
 | :---: | :---: | :---: |
 | ![dark-statement](docs/previews/mode-tab-deck-dark.png) | ![bento](docs/previews/mode-tab-deck-bento.png) | ![sticky-timeline](docs/previews/mode-travel-timeline.png) |
 
@@ -50,72 +54,77 @@
 
 ---
 
-## 一分钟安装
+## 3 步开始使用
 
-### 方式 1：一行命令（推荐，兼容 Codex / Claude Code / Antigravity / Cursor）
+### 第 1 步：装上这个 Skill
+
+**一行命令安装**（兼容 Codex / Claude Code / Antigravity / Cursor）：
 
 ```bash
 npx skills add hututu-ai/scroll-story-ppt
 ```
 
-### 方式 2：Git 克隆手动安装
+<details>
+<summary>不想用命令行？点这里看手动下载安装方法</summary>
 
-```bash
-git clone https://github.com/hututu-ai/scroll-story-ppt.git
+1. 点击本页面右上角绿色 `Code` → `Download ZIP` 下载并解压；
+2. 把里面的 `skills/scroll-story-ppt` 文件夹复制到你的 AI 工具 skills 目录：
+   - Codex：`~/.codex/skills/`
+   - Claude Code / Antigravity / 通用：`~/.agents/skills/`（或 `~/.claude/skills/`）
+3. 重启你的 AI 工具即可使用。
 
-# 安装到 Codex
-cp -R scroll-story-ppt/skills/scroll-story-ppt ~/.codex/skills/
+</details>
 
-# 或安装到 Claude Code / Antigravity / 通用 Agent 目录
-cp -R scroll-story-ppt/skills/scroll-story-ppt ~/.agents/skills/
-```
+### 第 2 步：把逐字稿发给 AI（直接抄下面这几句话）
 
-### 方式 3：小白零命令行安装
-1. 点击右侧 **Releases**（或顶部 `Code → Download ZIP`）下载压缩包并解压；
-2. 把里面的 `skills/scroll-story-ppt` 文件夹拖进 `~/.codex/skills/`（或 `~/.agents/skills/` / `~/.claude/skills/`）；
-3. 重启你的 AI 工具即可直接触发。
+装好后，把你的视频逐字稿发给 AI，加上下面任意一句就行：
 
----
+- **录教程 / 干货口播（最常用）**：
+  > 用 `scroll-story-ppt` 把我下面这段视频逐字稿做成**文件夹步进网页 PPT**，我要录屏讲解。稿子里提到的工具自动帮我配官方 Logo 和网页截图，抽象概念调用我的配图 Skill 配图。
+- **想换成 16:9 翻页 PPT 或长卷给粉丝看**：
+  > 内容不用改，帮我用 `scroll-story-ppt` 再出一版 **16:9 翻页 PPT**（或**轻野长卷 / 工作台长卷**）。
+- **换成你自己的账号配色**：
+  > 把这套网页 PPT 的主色换成我的品牌色 `#FF6B35`（换成你喜欢的颜色就行）。
 
-## 开箱即用示范指令（直接复制）
+### 第 3 步：打开网页，全屏开始录屏！
 
-- **逐字稿 → 录屏文件夹演示（带双轨自动配图）**：
-  > 用 `scroll-story-ppt` 把下面这段口播逐字稿整理成 `tab-deck` 物理文件夹步进演示。里面提到的工具自动抓取官方 Logo 和官网截图，抽象概念调用我的配图 Skill 生成纯白底手绘图，最后执行 `--verify` 验收并给我成品路径。
-- **长文 / 教程 → 轻野或粗野长卷**：
-  > 用 `scroll-story-ppt` 把这篇教程做成 `workbench-scroll` 粗野工作台长卷（或 `travel-scroll` 轻野长卷），按「痛点对比 → 拆解面板 → 暗黑核心宣言 → 流程 → 不对称 Bento」安排节奏。
-- **同一份演示一键换模式**：
-  > 保留刚才的 `story.json` 内容不变，帮我额外构建一份 `slides` 16:9 左右翻页 PPT 版本并完成自动验收。
+AI 会给你生成一个文件夹，双击里面的 **`index.html`** 就能在浏览器打开（断网也能用）：
 
-### 命令行一键构建与验收
-
-```bash
-python3 skills/scroll-story-ppt/scripts/scaffold_story.py \
-  story.json \
-  --mode tab-deck \
-  --output ./my-deck \
-  --overwrite \
-  --verify
-```
+- 按键盘 **`→`** 或 **`空格键`**：一步步把当前页的重点卡片亮出来，或者翻到下一页；
+- 按键盘 **`←`**：退回上一步；
+- 在长卷模式下按 **`M`** 键（或点右上角“收起”）：把右侧目录收起来，录屏画面更清爽；
+- 想换配图或改几句台词？直接告诉 AI 改哪一页就行，版面不会乱。
 
 ---
 
-## 三分钟个性化定制
+## 用自己的 IP 形象配图
 
-1. **换成你的品牌主色**：在 `story.json` 的 `meta` 里加一行 `"primary": "#你的六位色号"`，整套深浅色阶与高亮色自动同步派生。
-2. **接入你自己的 IP 配图 Skill**：把你自己的个人 IP 配图 Skill（或 `ian-xiaohei-illustrations`）装在本地 skills 目录，在指令里提一句 Skill 名称，`scroll-story-ppt` 就会直接委派给它生图，绝不覆盖你的画风。
-3. **支持 10 种布局 + 9 种语义模块**：详见 [story-schema.md](skills/scroll-story-ppt/references/story-schema.md) 与 [content-and-layouts.md](skills/scroll-story-ppt/references/content-and-layouts.md)。
+如果你平时做视频有自己的专属画风（比如小黑手绘插图，或者你自己改造过的个人 IP 配图 Skill），只要把它装在本地 skills 目录里，发逐字稿时顺手说一句「概念插画用我的 `xxx` 配图 Skill 来画」，就会自动按你的画风出图并放进网页 PPT 里。
 
 ---
 
-## 运行环境说明
+<details>
+<summary>给开发者 / 进阶玩家的说明（运行环境、数据结构与自动化能力）</summary>
 
-- **生成成品（必需）**：仅需 **Python 3.10+**（零第三方 pip 包依赖，完全离线可用）。
-- **自动抓取 Logo/截屏（`fetch_visuals.mjs`）与自动验收（`--verify`）**：需要 **Node.js 22+** 及本机任意 Chromium 系浏览器（Chrome / Chromium / Edge / Brave）。如环境暂未安装 Node/Chrome，去掉 `--verify` 参数仍可稳定生成离线 HTML。
+- **运行环境**：
+  - 生成离线 HTML 仅需 **Python 3.10+**（无第三方 pip 依赖）；
+  - 自动抓取官方 Logo / 官网实景截屏（`fetch_visuals.mjs`）与无头 Chrome 自动验收（`--verify`）需要 **Node.js 22+** 及本机任意 Chromium 系浏览器（Chrome / Edge / Brave）。
+- **核心架构**：
+  - 数据与样式完全解耦（Data-Only）：所有内容集中在 `story.json`，支持一键通过 `--mode` 切换 `tab-deck` / `travel-scroll` / `workbench-scroll` / `slides`；
+  - 前置文案与排版规则校验（`validate_story.py`）+ 后置多端无头 Chrome 渲染质检（`verify_render.mjs`）；
+  - 内置离线思源黑体（`SourceHanSansCN-Regular.otf` + `SourceHanSansCN-Heavy.otf`，SIL OFL 1.1），跨平台离线零字体漂移。
+- **命令行一键构建**：
+  ```bash
+  python3 skills/scroll-story-ppt/scripts/scaffold_story.py story.json --mode tab-deck --output ./my-deck --overwrite --verify
+  ```
+- 完整数据结构与组件文档见 [story-schema.md](skills/scroll-story-ppt/references/story-schema.md) 与 [content-and-layouts.md](skills/scroll-story-ppt/references/content-and-layouts.md)。
+
+</details>
 
 ---
 
 ## 致谢与开源协议
 
-- 本项目主体采用 **[CC BY-NC-SA 4.0](./LICENSE)**（署名-非商业性使用-相同方式共享）开源，欢迎个人学习、二次改造与开源分享，请勿直接倒卖商用。
+- 本项目采用 **[CC BY-NC-SA 4.0](./LICENSE)**（署名-非商业性使用-相同方式共享）开源，欢迎个人学习、二次改造与分享，请勿直接倒卖商用。
 - 内置离线字体 **Source Han Sans CN（思源黑体）** 遵循 **SIL Open Font License 1.1**，详见 [OFL-1.1.txt](skills/scroll-story-ppt/assets/starter/fonts/OFL-1.1.txt) 与 [NOTICE.md](./NOTICE.md)。
-- 感谢 `@esther` 的组件分类体系启发，以及 `Ian 小黑` 中文正文配图方法论灵感。
+- 感谢 `@esther` 的组件分类启发，以及 `Ian 小黑` 中文正文配图方法论灵感。
